@@ -6,6 +6,6 @@ defmodule EcoMix.MixProject do
   end
 
   defp deps do
-    [{:jason, "== 1.2.0"}]
+    [{:jason, "== 1.4.5"}]
   end
 end
