@@ -7,7 +7,7 @@ package-mode = false
 
 [tool.poetry.dependencies]
 python = "^3.9"
-attrs = "21.4.0"
+attrs = "26.1.0"
 
 [build-system]
 requires = ["poetry-core"]
