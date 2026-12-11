@@ -7,5 +7,5 @@ repositories {
 }
 
 dependencies {
-    implementation 'joda-time:joda-time:2.10'
+    implementation 'joda-time:joda-time:2.15.1'
 }
