@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "commander": "6.0.0"
+    "commander": "15.1.0"
   }
 }
