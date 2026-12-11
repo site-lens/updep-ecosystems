@@ -2,4 +2,4 @@
 name = "eco-uv"
 version = "0.1.0"
 requires-python = ">=3.9"
-dependencies = ["attrs==21.4.0"]
+dependencies = ["attrs==26.1.0"]
