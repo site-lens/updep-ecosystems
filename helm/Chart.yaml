@@ -3,5 +3,5 @@ name: eco-helm
 version: 0.1.0
 dependencies:
   - name: prometheus-node-exporter
-    version: 4.0.0
+    version: 6.0.0
     repository: https://prometheus-community.github.io/helm-charts
