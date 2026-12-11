@@ -1,0 +1,11 @@
+{
+  "name": "eco-npm-grouped",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "dotenv": "8.0.0"
+  },
+  "devDependencies": {
+    "ms": "2.0.0"
+  }
+}

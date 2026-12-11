@@ -1,0 +1,8 @@
+{
+    "name": "site-lens/eco-composer",
+    "description": "Dependabot canary (composer, no lockfile)",
+    "type": "project",
+    "require": {
+        "psr/log": "1.1.0"
+    }
+}

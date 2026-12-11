@@ -1,0 +1,128 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/npm"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "npm"
+    directory: "/npm-grouped"
+    schedule:
+      interval: "daily"
+    groups:
+      npm-grouped-all:
+        patterns:
+          - "*"
+  - package-ecosystem: "npm"
+    directory: "/npm-security"
+    schedule:
+      interval: "daily"
+    # version updates off; security updates still allowed
+    open-pull-requests-limit: 0
+  - package-ecosystem: "npm"
+    directory: "/tricky-npm-nolock"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "npm"
+    directory: "/tricky-missing"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "bun"
+    directory: "/bun"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pip"
+    directory: "/pip"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pip"
+    directory: "/poetry"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "uv"
+    directory: "/uv"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pip"
+    directory: "/tricky-pyproject-pep621"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pip"
+    directory: "/tricky-pyproject-nodeps"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "bundler"
+    directory: "/bundler"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "composer"
+    directory: "/composer"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "maven"
+    directory: "/maven"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "gradle"
+    directory: "/gradle"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "gradle"
+    directory: "/gradle-catalog"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "cargo"
+    directory: "/cargo"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "gomod"
+    directory: "/gomod"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "nuget"
+    directory: "/nuget"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "docker"
+    directory: "/docker"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "docker-compose"
+    directory: "/docker-compose"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "terraform"
+    directory: "/terraform"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "mix"
+    directory: "/mix"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/pub"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "helm"
+    directory: "/helm"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "devcontainers"
+    directory: "/devcontainers"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pre-commit"
+    directory: "/pre-commit"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "dotnet-sdk"
+    directory: "/dotnet-sdk"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "rust-toolchain"
+    directory: "/rust-toolchain"
+    schedule:
+      interval: "daily"

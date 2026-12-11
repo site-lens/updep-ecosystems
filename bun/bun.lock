@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "eco-bun",
+      "dependencies": {
+        "commander": "6.0.0",
+      },
+    },
+  },
+  "packages": {
+    "commander": ["commander@6.0.0", "", {}, "sha512-s7EA+hDtTYNhuXkTlhqew4txMZVdszBmKWSPEMxGr8ru8JXR7bLUFIAtPhcSuFdJQ0ILMxnJi8GkQL0yvDy/YA=="],
+  }
+}

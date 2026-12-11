@@ -1,0 +1,7 @@
+name: eco_pub
+description: Dependabot canary (pub, no lockfile)
+publish_to: none
+environment:
+  sdk: ">=2.12.0 <4.0.0"
+dependencies:
+  collection: 1.15.0

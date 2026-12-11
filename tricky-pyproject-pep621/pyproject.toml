@@ -1,0 +1,10 @@
+[build-system]
+requires = ["flit_core>=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "eco-pep621"
+version = "0.1.0"
+description = "PEP 621 dependencies, flit backend, no lockfile"
+requires-python = ">=3.9"
+dependencies = ["six==1.15.0"]
